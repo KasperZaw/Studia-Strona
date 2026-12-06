@@ -94,3 +94,45 @@ W motywie zastosowałem opisowe teksty alternatywne ilustracji, pusty atrybut `a
 ### Kontakt
 
 ![Podstrona z danymi kontaktowymi palarni Ziarno](zrzuty-ekranu/04-kontakt.png)
+
+---
+
+# MP2: motywy (L4 i L5)
+
+W ramach MP2 przygotowałem dwa motywy w identyfikacji Ziarna. Szczegółowe decyzje projektowe opisałem w README każdego motywu:
+
+| Zajęcia | Motyw | Typ | Opis |
+| --- | --- | --- | --- |
+| L4 | [`mojafirma`](app/public/wp-content/themes/mojafirma) | Motyw blokowy | [README motywu blokowego](app/public/wp-content/themes/mojafirma/README.md): struktura, hierarchia szablonów, wzorce, warianty stylu |
+| L5 | [`mf-child`](app/public/wp-content/themes/mf-child) | Motyw potomny Twenty Twenty-One | [README motywu potomnego](app/public/wp-content/themes/mf-child/README.md): hierarchia, hooki, style bloków, blok dynamiczny, dostępność, licencje |
+
+Paczki ZIP motywów są w katalogu `eksport/` (poza repozytorium, zgodnie z `.gitignore`).
+
+Do testów dodałem w bazie wpis „Jak zaparzyć kawę w dripie” (kategoria „Poradniki”) i szkic strony „Style bloków (demo L5)”. Dla Twenty Twenty-One przypisałem klasyczne menu do lokalizacji „primary” i wstawiłem blok „Informacja o firmie” do obszaru widżetów „Stopka”.
+
+## Zrzuty ekranu MP2
+
+| Widok | Motyw blokowy (L4) | Motyw potomny (L5) |
+| --- | --- | --- |
+| Strona główna | [l4-01-strona-glowna.png](zrzuty-ekranu/mp2/l4-01-strona-glowna.png) | [l5-01-strona-glowna.png](zrzuty-ekranu/mp2/l5-01-strona-glowna.png) |
+| Wpis / „O nas” | [l4-02-wpis-single.png](zrzuty-ekranu/mp2/l4-02-wpis-single.png) | [l5-02-o-nas.png](zrzuty-ekranu/mp2/l5-02-o-nas.png) (szablon `page-o-nas.php`) |
+| Szablon 404 / styl bloku w edytorze | [l4-03-404.png](zrzuty-ekranu/mp2/l4-03-404.png) | [l5-03-styl-bloku-edytor.jpg](zrzuty-ekranu/mp2/l5-03-styl-bloku-edytor.jpg) |
+| Notka pod wpisem (filtr `the_content`) | – | [l5-04-wpis-notka.png](zrzuty-ekranu/mp2/l5-04-wpis-notka.png) |
+| Widok mobilny (390 px) | [l4-04-mobile.png](zrzuty-ekranu/mp2/l4-04-mobile.png) | [l5-05-mobile-o-nas.png](zrzuty-ekranu/mp2/l5-05-mobile-o-nas.png) |
+
+## Użycie AI w MP2
+
+Claude Code (Claude Opus 5.5) wykorzystałem do:
+- wygenerowania plików obu motywów na podstawie kart zadań L4 i L5,
+- obliczenia kontrastu kolorów wariantów stylu,
+- wykonania zrzutów ekranu,
+- napisania README.
+
+Podczas sprawdzania w przeglądarce wykryte i poprawione zostały:
+- specyficzność stylu przycisku „Z cieniem”, który przegrywał z regułą Twenty Twenty-One,
+- podwójny nagłówek H1 na stronie głównej,
+- brak wzorców `ziarno/*` w motywie potomnym (strona główna była pusta).
+
+Ręczne poprawki: TODO (uzupełnij, co zmieniłeś samodzielnie).
+
+Opinie klientów we wzorcu `mojafirma/opinie` są fikcyjne, wygenerowane przez AI i oznaczone tak na stronie.
