@@ -97,42 +97,93 @@ W motywie zastosowałem opisowe teksty alternatywne ilustracji, pusty atrybut `a
 
 ---
 
-# MP2: motywy (L4 i L5)
+# MP2: motyw WordPress
 
-W ramach MP2 przygotowałem dwa motywy w identyfikacji Ziarna. Szczegółowe decyzje projektowe opisałem w README każdego motywu:
+Oddaję motyw potomny [`mf-child`](app/public/wp-content/themes/mf-child) (L5). Motyw blokowy [`mojafirma`](app/public/wp-content/themes/mojafirma) (L4) jest w repozytorium jako etap pośredni. Pierwszą wersję motywu blokowego oznaczyłem tagiem `v0.1.0`.
 
-| Zajęcia | Motyw | Typ | Opis |
+## Dlaczego motyw potomny
+
+Twenty Twenty-One jest motywem klasycznym, więc pozwala użyć hierarchii szablonów PHP i hooków. Motyw potomny nadpisuje tylko wybrane pliki. Rodzic pozostaje bez zmian, dlatego jego aktualizacja nie usuwa moich zmian.
+
+## Struktura plików
+
+```
+mf-child/
+├── style.css                     nagłówek (Template: twentytwentyone), kolory i fonty Ziarna
+├── functions.php                 ładowanie arkusza, hooki, style bloków, rejestracja bloku
+├── theme.json                    paleta i rozmiary fontów
+├── page-o-nas.php                szablon strony o slugu „o-nas”
+├── template-parts/header/
+│   └── site-branding.php         nadpisany plik rodzica: tytuł witryny jako <p> na stronie głównej
+├── blocks/info-firmy/            blok dynamiczny: block.json, index.js, index.asset.php, render.php
+├── patterns/                     wzorce strony głównej
+├── languages/mf-child.pot        szablon tłumaczeń
+└── assets/                       fonty, zdjęcia, ikony
+```
+
+## Hierarchia szablonów
+
+Dla strony „O nas” WordPress szuka plików w kolejności `page-o-nas.php` → `page-6.php` → `page.php` → `singular.php` → `index.php`. Plik z motywu potomnego ma pierwszeństwo przed plikiem rodzica. Strona „O nas” używa więc `page-o-nas.php`, a pozostałe strony korzystają z `page.php` rodzica.
+
+Sprawdzenie szablonów motywu blokowego `mojafirma` (L4):
+
+| Widok | Adres | Szablon |
+| --- | --- | --- |
+| Strona główna | `/` | `front-page.html` |
+| Strona | `/o-nas/` | `page.html` |
+| Wpis | `/jak-zaparzyc-kawe-w-dripie/` | `single.html` |
+| Kategoria | `/category/poradniki/` | `archive.html` |
+| Nieistniejący adres | `/nie-ma-takiej-strony/` | `404.html` |
+| Wyszukiwanie | `/?s=kawa` | `index.html` |
+
+## Użyte hooki
+
+| Hook | Typ | Funkcja | Działanie |
 | --- | --- | --- | --- |
-| L4 | [`mojafirma`](app/public/wp-content/themes/mojafirma) | Motyw blokowy | [README motywu blokowego](app/public/wp-content/themes/mojafirma/README.md): struktura, hierarchia szablonów, wzorce, warianty stylu |
-| L5 | [`mf-child`](app/public/wp-content/themes/mf-child) | Motyw potomny Twenty Twenty-One | [README motywu potomnego](app/public/wp-content/themes/mf-child/README.md): hierarchia, hooki, style bloków, blok dynamiczny, dostępność, licencje |
+| `wp_enqueue_scripts` | akcja | `mf_child_enqueue_styles` | Ładuje arkusz potomka po arkuszu rodzica |
+| `after_setup_theme` | akcja | `mf_child_setup` | Ładuje tłumaczenia z domeną `mf-child` |
+| `excerpt_length` | filtr | `mf_excerpt_length` | Skraca zajawki do 25 słów |
+| `the_content` | filtr | `mf_add_note` | Dodaje notkę z linkiem do kontaktu pod pojedynczym wpisem |
+| `init` | akcja | `mf_register_block_styles` | Rejestruje style „Z cieniem” (przycisk) i „Karta” (grupa) |
+| `init` | akcja | `mf_register_blocks` | Rejestruje blok dynamiczny „Informacja o firmie” |
 
-Paczki ZIP motywów są w katalogu `eksport/` (poza repozytorium, zgodnie z `.gitignore`).
+Funkcje mają prefiks `mf_`. Wypisywane wartości przechodzą przez `esc_html()` lub `esc_url()`.
 
-Do testów dodałem w bazie wpis „Jak zaparzyć kawę w dripie” (kategoria „Poradniki”) i szkic strony „Style bloków (demo L5)”. Dla Twenty Twenty-One przypisałem klasyczne menu do lokalizacji „primary” i wstawiłem blok „Informacja o firmie” do obszaru widżetów „Stopka”.
+Blok „Informacja o firmie” jest dynamiczny, ponieważ `render.php` tworzy jego HTML przy każdym wyświetleniu. Zmiana nazwy witryny lub telefonu aktualizuje więc wszystkie miejsca, w których występuje blok.
+
+## Dostępność
+
+- Kontrast:
+  - tekst przycisku „Z cieniem”: 6,66:1,
+  - tekst w karcie: 13,36:1,
+  - tekst główny: 15,44:1.
+
+  Wszystkie wartości przekraczają minimum 4,5:1 z WCAG 2.2.
+- Na stronie głównej jest tylko jeden nagłówek H1. Tytuł witryny jest akapitem.
+- Link „Przejdź do treści”, widoczny fokus i menu mobilne pochodzą z motywu Twenty Twenty-One.
+
+## Licencje
+
+| Element | Licencja |
+| --- | --- |
+| Motywy MF Child, Moja Firma i Twenty Twenty-One | GNU GPL v2 lub nowsza |
+| Fonty Manrope i Literata | SIL Open Font License 1.1 |
+| Zdjęcia i ikony | Opisane w sekcji „Źródła materiałów i licencje” powyżej |
 
 ## Zrzuty ekranu MP2
 
-| Widok | Motyw blokowy (L4) | Motyw potomny (L5) |
-| --- | --- | --- |
-| Strona główna | [l4-01-strona-glowna.png](zrzuty-ekranu/mp2/l4-01-strona-glowna.png) | [l5-01-strona-glowna.png](zrzuty-ekranu/mp2/l5-01-strona-glowna.png) |
-| Wpis / „O nas” | [l4-02-wpis-single.png](zrzuty-ekranu/mp2/l4-02-wpis-single.png) | [l5-02-o-nas.png](zrzuty-ekranu/mp2/l5-02-o-nas.png) (szablon `page-o-nas.php`) |
-| Szablon 404 / styl bloku w edytorze | [l4-03-404.png](zrzuty-ekranu/mp2/l4-03-404.png) | [l5-03-styl-bloku-edytor.jpg](zrzuty-ekranu/mp2/l5-03-styl-bloku-edytor.jpg) |
-| Notka pod wpisem (filtr `the_content`) | – | [l5-04-wpis-notka.png](zrzuty-ekranu/mp2/l5-04-wpis-notka.png) |
-| Widok mobilny (390 px) | [l4-04-mobile.png](zrzuty-ekranu/mp2/l4-04-mobile.png) | [l5-05-mobile-o-nas.png](zrzuty-ekranu/mp2/l5-05-mobile-o-nas.png) |
+### Strona główna
 
-## Użycie AI w MP2
+![Strona główna w motywie MF Child](zrzuty-ekranu/mp2/l5-01-strona-glowna.png)
 
-Claude Code (Claude Opus 5.5) wykorzystałem do:
-- wygenerowania plików obu motywów na podstawie kart zadań L4 i L5,
-- obliczenia kontrastu kolorów wariantów stylu,
-- wykonania zrzutów ekranu,
-- napisania README.
+### Strona „O nas” z szablonu page-o-nas.php
 
-Podczas sprawdzania w przeglądarce wykryte i poprawione zostały:
-- specyficzność stylu przycisku „Z cieniem”, który przegrywał z regułą Twenty Twenty-One,
-- podwójny nagłówek H1 na stronie głównej,
-- brak wzorców `ziarno/*` w motywie potomnym (strona główna była pusta).
+![Strona O nas w szablonie page-o-nas.php](zrzuty-ekranu/mp2/l5-02-o-nas.png)
 
-Ręczne poprawki: TODO (uzupełnij, co zmieniłeś samodzielnie).
+### Styl bloku w edytorze
 
-Opinie klientów we wzorcu `mojafirma/opinie` są fikcyjne, wygenerowane przez AI i oznaczone tak na stronie.
+![Przycisk ze stylem Z cieniem w edytorze bloków](zrzuty-ekranu/mp2/l5-03-styl-bloku-edytor.jpg)
+
+### Widok mobilny
+
+![Strona O nas na ekranie o szerokości 390 px](zrzuty-ekranu/mp2/l5-05-mobile-o-nas.png)
