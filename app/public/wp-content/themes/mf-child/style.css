@@ -1,0 +1,122 @@
+/*
+Theme Name:   MF Child
+Template:     twentytwentyone
+Description:  Motyw potomny Twenty Twenty-One do MP2 (CMS lab, CDV) w identyfikacji palarni kawy „Ziarno”.
+Author:       Kacper Zawadzki
+Version:      1.0.0
+Requires PHP: 7.4
+License:      GNU General Public License v2 or later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  mf-child
+*/
+
+/* ---------- Fonty z identyfikacji MP1 (pliki lokalne, SIL OFL 1.1) ---------- */
+@font-face {
+	font-family: "Manrope";
+	src: url("assets/fonts/Manrope-VariableFont_wght.woff2") format("woff2");
+	font-weight: 200 800;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Literata";
+	src: url("assets/fonts/Literata72pt-SemiBold.woff2") format("woff2");
+	font-weight: 600;
+	font-display: swap;
+}
+
+/* ---------- Zmienne: nadpisujemy tylko to, co potrzebne ---------- */
+:root {
+	--mf-accent: #8a4520;      /* rdzawy brąz – linki i przyciski, 6,66:1 na kremie */
+	--mf-espresso: #2a1c14;    /* tekst */
+	--mf-krem: #fbf7f1;        /* tło */
+	--mf-latte: #f1e6d6;       /* tło wyróżnień */
+	--mf-zielen: #1e4d3e;      /* tło notki pod wpisem */
+
+	/* Zmienne rodzica Twenty Twenty-One */
+	--font-headings: "Literata", Georgia, serif;
+	--font-base: "Manrope", system-ui, sans-serif;
+	--global--color-background: var(--mf-krem);
+	--global--color-primary: var(--mf-espresso);
+	--global--color-secondary: var(--mf-espresso);
+	--global--color-primary-hover: var(--mf-accent);
+	--button--color-background: var(--mf-accent);
+	--button--color-text-hover: var(--mf-accent);
+}
+
+body {
+	background-color: var(--mf-krem);
+}
+
+/* Linki */
+a,
+.site a:not(.wp-block-button__link):not(.wp-block-file__button) {
+	color: var(--mf-accent);
+}
+a:hover {
+	color: var(--mf-espresso);
+}
+
+/* Nagłówki krojem Literata */
+h1, h2, h3, h4, h5, h6,
+.site-title,
+.entry-title {
+	font-family: var(--font-headings);
+	font-weight: 600;
+}
+
+/* ---------- Szablon page-o-nas.php ---------- */
+.mf-o-nas .entry-header {
+	border-bottom: 3px solid var(--mf-accent);
+	padding-bottom: 1rem;
+}
+.mf-template-badge {
+	display: inline-block;
+	margin: 0 0 1rem;
+	padding: 0.25rem 0.75rem;
+	border-radius: 999px;
+	background: var(--mf-espresso);
+	color: var(--mf-krem);
+	font-size: var(--global--font-size-xs);
+	font-weight: 700;
+}
+.mf-lead {
+	font-size: var(--global--font-size-lg);
+	color: var(--mf-espresso);
+}
+.mf-dane-firmy {
+	margin-top: 2rem;
+	padding: 1.5rem;
+	border-radius: 16px;
+	background: var(--mf-latte);
+}
+
+/* ---------- Notka pod wpisem (filtr the_content) ---------- */
+.mf-note {
+	margin-top: 2rem;
+	padding: 1rem 1.25rem;
+	border-left: 4px solid var(--mf-accent);
+	background: var(--mf-latte);
+	font-weight: 600;
+}
+
+/* ---------- Elementy wzorców strony głównej (wspólne z motywem Ziarno) ---------- */
+.ziarno-card {
+	border-radius: 16px;
+	overflow: hidden;
+	height: 100%;
+}
+.ziarno-card .wp-block-image img {
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	width: 100%;
+}
+.ziarno-round img { border-radius: 16px; }
+.ziarno-icon img { width: 56px; height: 56px; }
+.ziarno-price { font-weight: 700; color: var(--mf-accent); }
+/* Na ciemnym tle sekcji CTA linki i nagłówki jasne */
+.has-accent-3-background-color a:not(.wp-block-button__link),
+.has-contrast-background-color a:not(.wp-block-button__link) { color: var(--mf-krem); }
+
+@media (max-width: 600px) {
+	.ziarno-hero h1 { font-size: 2.25rem !important; }
+}

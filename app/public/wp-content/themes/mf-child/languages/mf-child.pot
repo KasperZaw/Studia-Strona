@@ -1,0 +1,205 @@
+# Copyright (C) 2026 Kacper Zawadzki
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MF Child 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mf-child\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-06T17:33:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mf-child\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "MF Child"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Motyw potomny Twenty Twenty-One do MP2 (CMS lab, CDV) w identyfikacji palarni kawy „Ziarno”."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Kacper Zawadzki"
+msgstr ""
+
+#: blocks/info-firmy/render.php:17
+msgid "Telefon:"
+msgstr ""
+
+#: functions.php:44
+msgid "Masz pytania o naszą kawę? Napisz do nas."
+msgstr ""
+
+#: functions.php:46
+msgid "Przejdź do kontaktu"
+msgstr ""
+
+#: functions.php:59
+msgid "Z cieniem"
+msgstr ""
+
+#: functions.php:74
+msgid "Karta"
+msgstr ""
+
+#: functions.php:95
+msgid "Ziarno"
+msgstr ""
+
+#: page-o-nas.php:18
+msgid "Szablon: page-o-nas.php (motyw potomny)"
+msgstr ""
+
+#: page-o-nas.php:29
+msgid "Dane firmy"
+msgstr ""
+
+#: patterns/atuty.php
+msgctxt "Pattern title"
+msgid "Ziarno — trzy atuty z ikonami"
+msgstr ""
+
+#: patterns/atuty.php
+msgctxt "Pattern description"
+msgid "Nagłówek sekcji i trzy kolumny z ikoną, tytułem i opisem."
+msgstr ""
+
+#: patterns/cta.php
+msgctxt "Pattern title"
+msgid "Ziarno — wezwanie do kontaktu"
+msgstr ""
+
+#: patterns/cta.php
+msgctxt "Pattern description"
+msgid "Ciemnozielony pas z nagłówkiem, tekstem i przyciskiem do strony Kontakt."
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Ziarno — sekcja powitalna (hero)"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "Duży nagłówek strony głównej z opisem, przyciskami i zdjęciem."
+msgstr ""
+
+#: patterns/kontakt-dane.php
+msgctxt "Pattern title"
+msgid "Ziarno — dane kontaktowe"
+msgstr ""
+
+#: patterns/kontakt-dane.php
+msgctxt "Pattern description"
+msgid "Trzy kolumny z adresem, telefonem i e-mailem."
+msgstr ""
+
+#: patterns/oferta-karty.php
+msgctxt "Pattern title"
+msgid "Ziarno — karty produktów"
+msgstr ""
+
+#: patterns/oferta-karty.php
+msgctxt "Pattern description"
+msgid "Trzy karty kaw ze zdjęciem, opisem i ceną."
+msgstr ""
+
+#: patterns/tekst-obraz.php
+msgctxt "Pattern title"
+msgid "Ziarno — tekst ze zdjęciem"
+msgstr ""
+
+#: patterns/tekst-obraz.php
+msgctxt "Pattern description"
+msgid "Dwie kolumny: zdjęcie palarni i krótki tekst o firmie z przyciskiem."
+msgstr ""
+
+#: blocks/info-firmy/index.js:17
+msgid "Ustawienia"
+msgstr ""
+
+#: blocks/info-firmy/index.js:19
+msgid "Pokaż telefon"
+msgstr ""
+
+#: blocks/info-firmy/block.json
+msgctxt "block title"
+msgid "Informacja o firmie"
+msgstr ""
+
+#: blocks/info-firmy/block.json
+msgctxt "block description"
+msgid "Dynamiczny blok z nazwą i telefonem firmy."
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Krem (tło)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Espresso (tekst)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rdzawy brąz"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Latte"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Butelkowa zieleń"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ciepła szarość"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Biel"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Linia"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Mały"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Średni"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Duży"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Bardzo duży"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Ogromny"
+msgstr ""

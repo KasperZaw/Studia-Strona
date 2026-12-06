@@ -1,0 +1,104 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": false,
+		"color": {
+			"defaultPalette": false,
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Krem (tło)",
+					"color": "#FBF7F1"
+				},
+				{
+					"slug": "contrast",
+					"name": "Espresso (tekst)",
+					"color": "#2A1C14"
+				},
+				{
+					"slug": "accent-1",
+					"name": "Rdzawy brąz",
+					"color": "#8A4520"
+				},
+				{
+					"slug": "accent-2",
+					"name": "Latte",
+					"color": "#F1E6D6"
+				},
+				{
+					"slug": "accent-3",
+					"name": "Butelkowa zieleń",
+					"color": "#1E4D3E"
+				},
+				{
+					"slug": "accent-4",
+					"name": "Ciepła szarość",
+					"color": "#5E5049"
+				},
+				{
+					"slug": "accent-5",
+					"name": "Biel",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "accent-6",
+					"name": "Linia",
+					"color": "#D9C9B4"
+				}
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"defaultFontSizes": false,
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "Mały",
+					"size": "0.9375rem",
+					"fluid": false
+				},
+				{
+					"slug": "medium",
+					"name": "Średni",
+					"size": "1.0625rem",
+					"fluid": {
+						"min": "1rem",
+						"max": "1.125rem"
+					}
+				},
+				{
+					"slug": "large",
+					"name": "Duży",
+					"size": "1.375rem",
+					"fluid": {
+						"min": "1.2rem",
+						"max": "1.5rem"
+					}
+				},
+				{
+					"slug": "x-large",
+					"name": "Bardzo duży",
+					"size": "2rem",
+					"fluid": {
+						"min": "1.6rem",
+						"max": "2.25rem"
+					}
+				},
+				{
+					"slug": "xx-large",
+					"name": "Ogromny",
+					"size": "3.25rem",
+					"fluid": {
+						"min": "2.25rem",
+						"max": "3.75rem"
+					}
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1200px"
+		}
+	}
+}
