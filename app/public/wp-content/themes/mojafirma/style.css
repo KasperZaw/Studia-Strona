@@ -1,0 +1,23 @@
+/*
+Theme Name: Moja Firma
+Theme URI: https://github.com/KasperZaw/Studia-Strona
+Author: Kacper Zawadzki
+Description: Motyw blokowy dla fikcyjnej palarni kawy „Ziarno” (MP2, laboratorium CMS, CDV). Paleta, typografia i style w theme.json, szablony zgodne z hierarchią, wzorce strony głównej i wariant ciemny.
+Requires at least: 6.6
+Tested up to: 7.0
+Requires PHP: 7.4
+Version: 0.1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: mojafirma
+Tags: block-patterns, full-site-editing, accessibility-ready
+*/
+
+/* Struktura katalogu motywu (wp-content/themes/mojafirma):
+   style.css   – ten nagłówek (wymagany)
+   theme.json  – ustawienia i style (paleta, fonty, CSS globalny)
+   templates/  – index.html (wymagany), single, page, archive, 404, front-page
+   parts/      – header.html, footer.html
+   patterns/   – wzorce PHP: hero-cta, uslugi, opinie
+   styles/     – warianty stylu: ciemny.json, wysoki-kontrast.json
+   Style wizualne są w theme.json, nie tutaj. */

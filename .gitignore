@@ -1,0 +1,5 @@
+# Paczki ZIP motywów (eksport, nie wersjonujemy)
+*.zip
+# Pliki systemowe i zależności
+.DS_Store
+node_modules/

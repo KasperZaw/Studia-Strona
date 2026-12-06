@@ -1,0 +1,301 @@
+# Copyright (C) 2026 Kacper Zawadzki
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Moja Firma 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mojafirma\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-06T17:33:13+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mojafirma\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Moja Firma"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/KasperZaw/Studia-Strona"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Motyw blokowy dla fikcyjnej palarni kawy „Ziarno” (MP2, laboratorium CMS, CDV). Paleta, typografia i style w theme.json, szablony zgodne z hierarchią, wzorce strony głównej i wariant ciemny."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Kacper Zawadzki"
+msgstr ""
+
+#: patterns/hero-cta.php
+msgctxt "Pattern title"
+msgid "Hero z wezwaniem do działania"
+msgstr ""
+
+#: patterns/hero-cta.php
+msgctxt "Pattern description"
+msgid "Sekcja powitalna strony głównej: nagłówek, opis, dwa przyciski i zdjęcie."
+msgstr ""
+
+#: patterns/hero-cta.php:20
+msgid "Palarnia kawy speciality"
+msgstr ""
+
+#: patterns/hero-cta.php:23
+msgid "Świeżo palona kawa prosto z Warszawy"
+msgstr ""
+
+#: patterns/hero-cta.php:26
+msgid "Wybieramy ziarno od sprawdzonych farm, palimy je w małych partiach i wysyłamy w ciągu 48 godzin od wypalenia."
+msgstr ""
+
+#: patterns/hero-cta.php:31
+msgid "Zobacz ofertę"
+msgstr ""
+
+#: patterns/hero-cta.php:34
+msgid "Napisz do nas"
+msgstr ""
+
+#: patterns/hero-cta.php:43
+msgid "Biała filiżanka wypełniona palonymi ziarnami kawy, otoczona morzem ziaren"
+msgstr ""
+
+#: patterns/opinie.php
+msgctxt "Pattern title"
+msgid "Opinie klientów"
+msgstr ""
+
+#: patterns/opinie.php
+msgctxt "Pattern description"
+msgid "Trzy cytaty klientów w kolumnach na ciemnozielonym tle."
+msgstr ""
+
+#: patterns/opinie.php:13
+msgid "Najlepsza Etiopia, jaką piłam w domu. Paczka przyszła dwa dni po wypaleniu."
+msgstr ""
+
+#: patterns/opinie.php:14
+msgid "Anna, Kraków"
+msgstr ""
+
+#: patterns/opinie.php:17
+msgid "Warsztaty z przelewów otworzyły mi oczy. Wreszcie wiem, jak dobrać mielenie."
+msgstr ""
+
+#: patterns/opinie.php:18
+msgid "Michał, Warszawa"
+msgstr ""
+
+#: patterns/opinie.php:21
+msgid "Kawa dla naszego biura zawsze na czas, a zespół pyta o kolejne odmiany."
+msgstr ""
+
+#: patterns/opinie.php:22
+msgid "Ola, kierowniczka biura"
+msgstr ""
+
+#: patterns/opinie.php:29
+msgid "Co mówią klienci"
+msgstr ""
+
+#: patterns/opinie.php:49
+msgid "Opinie są fikcyjne i zostały wygenerowane przez AI na potrzeby projektu studenckiego."
+msgstr ""
+
+#: patterns/uslugi.php
+msgctxt "Pattern title"
+msgid "Usługi"
+msgstr ""
+
+#: patterns/uslugi.php
+msgctxt "Pattern description"
+msgid "Nagłówek sekcji i trzy karty usług ze zdjęciem, tytułem i opisem."
+msgstr ""
+
+#: patterns/uslugi.php:14
+msgid "Piec do palenia kawy w palarni"
+msgstr ""
+
+#: patterns/uslugi.php:15
+msgid "Kawa ziarnista"
+msgstr ""
+
+#: patterns/uslugi.php:16
+msgid "Single origin i mieszanki palone co tydzień, w paczkach 250 g i 1 kg."
+msgstr ""
+
+#: patterns/uslugi.php:20
+msgid "Barista przygotowuje kawę przelewową"
+msgstr ""
+
+#: patterns/uslugi.php:21
+msgid "Warsztaty baristyczne"
+msgstr ""
+
+#: patterns/uslugi.php:22
+msgid "Kameralne zajęcia z parzenia kawy alternatywnymi metodami i espresso."
+msgstr ""
+
+#: patterns/uslugi.php:26
+msgid "Filiżanka latte z wzorem z mlecznej pianki"
+msgstr ""
+
+#: patterns/uslugi.php:27
+msgid "Kawa dla firm"
+msgstr ""
+
+#: patterns/uslugi.php:28
+msgid "Regularne dostawy kawy do biur i kawiarni wraz z doradztwem w doborze sprzętu."
+msgstr ""
+
+#: patterns/uslugi.php:35
+msgid "Czym się zajmujemy"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Krem (tło)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Espresso (tekst)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rdzawy brąz"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Latte"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Butelkowa zieleń"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ciepła szarość"
+msgstr ""
+
+#: theme.json
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Biel"
+msgstr ""
+
+#: theme.json
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Linia"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Literata"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Mały"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Średni"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Duży"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Bardzo duży"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Ogromny"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Nagłówek"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Stopka"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Strona bez tytułu"
+msgstr ""
+
+#: styles/ciemny.json
+msgctxt "Style variation name"
+msgid "Ciemny"
+msgstr ""
+
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Tło"
+msgstr ""
+
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Tekst"
+msgstr ""
+
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Kolor marki"
+msgstr ""
+
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Tło wyróżnień"
+msgstr ""
+
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Tło sekcji opinii"
+msgstr ""
+
+#: styles/ciemny.json
+#: styles/wysoki-kontrast.json
+msgctxt "Color name"
+msgid "Tekst dodatkowy"
+msgstr ""
+
+#: styles/wysoki-kontrast.json
+msgctxt "Style variation name"
+msgid "Wysoki kontrast"
+msgstr ""
